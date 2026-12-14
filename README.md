@@ -1,20 +1,21 @@
-### Hi there 👋 This is Ayan
-Passionate about pixels and code, I'm on a mission to craft exceptional digital experiences. 
+# Ayan Ryskozhayev
 
-### 💻 Tech Stack
-- **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3
-- **Frameworks/Libraries:** React.js, Angular.js and Vue.js
-- **Platform:** Node.js
-- **Styling:** Sass, Styled Components
-- **Version Control:** Git, GitHub, Gitlab, Bitbucked
+**Software engineer · Auckland, New Zealand**
 
-### 🎮 Hobby
-- **Languages for the game industry:** Lua
-- **Game Development Tools:** Phaser.js, HTML5
+I like understanding how things work — from a UI component to the infrastructure behind it.
 
-### 🌐 Let's Connect
-<!--
-- **Portfolio:**
--->
-Feel free to reach out for collaboration, discussions about the latest tech trends, or just to share your favorite games and game development experiences. Let's build something amazing together! 🚀
+![Engineering playground — technologies orbiting a development laptop](./engineering.svg)
 
+## Engineering playground
+
+| Project | What I'm building |
+| --- | --- |
+| [Oi-Boy Academy](https://github.com/ayankz/oi-boy-edu) | A learning platform and a hands-on Google Cloud engineering project. [Live app](https://oi-boy.ayan-dev.online) |
+
+## Currently exploring
+
+Cloud engineering · AI agents · Infrastructure as Code · Systems programming
+
+---
+
+*Understand. Build. Improve. Repeat.*
