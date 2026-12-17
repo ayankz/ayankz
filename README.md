@@ -10,7 +10,7 @@ I like understanding how things work — from a UI component to the infrastructu
 
 | Project | What I'm building |
 | --- | --- |
-| [Oi-Boy Academy](https://github.com/ayankz/oi-boy-edu) | A learning platform and a hands-on Google Cloud engineering project. [Live app](https://oi-boy.ayan-dev.online) |
+| [Oi-Boy Academy](https://github.com/ayankz/oi-boy-edu) | A self-built learning platform with automated cloud infrastructure, CI/CD, headless CMS and content automation. [Live app](https://oi-boy.ayan-dev.online) |
 
 ## Currently exploring
 
